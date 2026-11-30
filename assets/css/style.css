@@ -3982,6 +3982,10 @@ div.goal-target {
   padding-bottom: 60px; }
   .layout-progrestatus-objetivos .om-overview-title {
     margin-bottom: 24px; }
+  .layout-progrestatus-objetivos .om-overview-title--with-desc {
+    margin-bottom: 8px; }
+  .layout-progrestatus-objetivos .om-overview-desc {
+    margin: 0 0 24px; }
   .layout-progrestatus-objetivos .om-overview-section {
     margin-top: 16px;
     padding-top: 8px; }

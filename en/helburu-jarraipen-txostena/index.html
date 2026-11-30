@@ -142,7 +142,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/site/assets/css/style.css?v=20261126151658">
+        <link rel="stylesheet" href="/site/assets/css/style.css?v=20261130143939">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -641,7 +641,13 @@ var MET_SCORES_BY_GOAL = {
 
 
   <!-- Barra panorÃ¡mica: 17 objetivos situados segÃºn su puntuaciÃ³n -->
-  <h2 class="om-overview-title">Goals reporting status</h2>
+  
+  
+  
+  <h2 class="om-overview-title om-overview-title--with-desc">Goals reporting status</h2>
+  
+  <p class="om-overview-desc">Goal progress shows the level of progress of each of the 17 Sustainable Development Goals. Click on the image of a goal to see the progress data for its targets and indicators.</p>
+  
   <div class="om-overview-section">
     <div class="om-overview-track om-overview-track--icons"
          id="om-overview-track" aria-hidden="true">
@@ -2738,7 +2744,7 @@ var MET_SCORES_BY_GOAL = {
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = '';</script>
 
-<script src='/site/assets/js/sdg.js?v=20261126151658'></script>
+<script src='/site/assets/js/sdg.js?v=20261130143939'></script>
 
 
 <script>
@@ -2758,7 +2764,7 @@ var MET_SCORES_BY_GOAL = {
 
     
     
-    <script src="/site/assets/js/custom.js?v=20261126151658"></script><script>
+    <script src="/site/assets/js/custom.js?v=20261130143939"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>
